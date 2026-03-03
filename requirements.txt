@@ -1,0 +1,11 @@
+python-dotenv==1.0.1
+httpx==0.27.0
+beautifulsoup4==4.12.3
+playwright==1.44.0
+pydantic==2.7.1
+anthropic==0.28.0
+rich==13.7.1
+prompt_toolkit==3.0.46
+PyYAML==6.0.1
+google-auth==2.29.0
+google-auth-oauthlib==1.2.0

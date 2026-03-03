@@ -1,0 +1,121 @@
+candidate:
+  name: Daniel Antunes
+  email: dap.junioruvv@gmail.com
+  phone: "(27) 981571426"
+  location: Vila Velha, ES
+  linkedin: linkedin.com/in/daniel-antunes-in
+  github: github.com/danielantunes-repo
+  portfolio: danieantunes.vercel.app
+
+  summary: >
+    Desenvolvedor Front-End com experiência prática em React, Next.js e TypeScript,
+    atuando no desenvolvimento de interfaces escaláveis, acessíveis e performáticas.
+    Vivência em projetos em produção, integração com APIs REST, componentização e
+    melhoria contínua da experiência do usuário, com foco em qualidade de código e
+    entrega de valor ao negócio.
+
+  tone: direto, sem clichês, foco em resultados concretos, máximo 250 palavras
+
+  languages:
+    - pt-BR
+    - en
+
+stack:
+  core:
+    - React
+    - Next.js
+    - TypeScript
+    - Angular
+    - Java
+    - Python
+  adjacent:
+    - JavaScript
+    - Node.js
+    - Vue.js
+    - HTML
+    - CSS
+    - Tailwind
+    - Chakra UI
+    - DaisyUI
+    - Vite
+    - React Query
+    - Zustand
+    - Docker
+    - Git
+    - Jest
+
+experience:
+  - company: Tempest
+    role: Desenvolvedor Frontend Jr
+    period: Jan/2025 - Atual
+    highlights:
+      - Desenvolvimento e evolução de aplicações frontend com React, TypeScript e Next.js
+      - Integração do frontend com APIs REST com tratamento de estados, loading e erros
+      - Reestruturação completa do site com componentização e melhoria de performance
+      - Desenvolvimento e manutenção de painel administrativo
+
+projects:
+  - name: Bondi
+    role: Desenvolvedor Frontend (Freelancer)
+    period: Mar/2025 - Atual
+    stack:
+      - React
+      - TypeScript
+      - Vite
+    highlights:
+      - Desenvolvimento e manutenção do frontend com foco em performance e usabilidade
+      - Refatoração de fluxos de cadastro e busca reduzindo fricção do usuário
+      - Criação de componentes reutilizáveis orientados à visualização de dados
+
+  - name: job-application-agent
+    role: Projeto pessoal
+    period: 2025
+    stack:
+      - Python
+      - SQLite
+      - Anthropic Claude
+    highlights:
+      - Agente autônomo de candidatura a vagas com pipeline de coleta, scoring e geração de cartas via LLM
+
+education:
+  - degree: Análise e Desenvolvimento de Sistemas
+    institution: Faculdade Multivix
+    year: 2026
+  - degree: Analista de Dados
+    institution: Martech Academy
+    year: 2024
+  - degree: Desenvolvimento Web FullStack
+    institution: Gama Academy
+    year: 2022
+
+preferences:
+  remote: true
+  hybrid: true
+  locations_accepted:
+    - Remote
+    - Remoto
+    - Vila Velha
+    - Vitória
+    - ES
+    - Espírito Santo
+  seniority_target:
+    - júnior
+    - junior
+    - trainee
+    - estágio
+    - entry level
+    - jr
+
+search_keywords:
+  pt:
+    - desenvolvedor frontend junior
+    - frontend jr react
+    - desenvolvedor react junior
+    - frontend typescript junior
+    - desenvolvedor next.js junior
+    - desenvolvedor angular junior
+  en:
+    - junior frontend developer
+    - react developer junior
+    - frontend engineer entry level
+    - junior react typescript developer

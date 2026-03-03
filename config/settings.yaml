@@ -1,0 +1,33 @@
+llm:
+  provider: anthropic
+  model: claude-haiku-4-5-20251001
+  max_tokens: 800
+  temperature: 0.7
+
+scoring:
+  threshold: 40
+  weights:
+    core_stack_match: 25
+    core_stack_max: 50
+    junior_friendly: 20
+    remote_hybrid: 15
+    adjacent_stack: 10
+    learning_culture: 5
+  penalties:
+    experience_years_3plus: -30
+    senior_required: -50
+    stack_mismatch: -20
+
+collectors:
+  default_delay_min: 2
+  default_delay_max: 5
+  max_retries: 3
+  timeout: 30
+
+database:
+  path: data/jobs.db
+
+gmail:
+  credentials_path: config/gmail_credentials.json
+  token_path: config/gmail_token.json
+  sender_name: Daniel Antunes

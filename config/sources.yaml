@@ -1,0 +1,65 @@
+sources:
+  remoteok:
+    enabled: true
+    type: api
+    base_url: https://remoteok.com/api
+    tags:
+      - react
+      - typescript
+      - frontend
+      - nextjs
+      - angular
+    max_jobs: 10
+
+  programathor:
+    enabled: true
+    type: scrape
+    base_url: https://programathor.com.br/jobs
+    search_params:
+      - frontend
+      - react
+      - typescript
+    max_jobs: 10
+
+  infojobs:
+    enabled: true
+    type: scrape
+    base_url: https://www.infojobs.com.br/empregos.aspx
+    search_params:
+      - desenvolvedor frontend
+      - react developer
+      - desenvolvedor react
+    max_jobs: 10
+
+  gupy:
+    enabled: true
+    type: api
+    base_url: https://portal.api.gupy.io/api/job
+    search_params:
+      - frontend
+      - react
+      - typescript
+    max_jobs: 10
+
+  indeed:
+    enabled: true
+    type: playwright
+    base_url: https://br.indeed.com/jobs
+    search_params:
+      - "desenvolvedor frontend junior"
+      - "react typescript junior"
+    location: Brasil
+    max_jobs: 10
+
+  linkedin:
+    enabled: true
+    type: playwright
+    base_url: https://www.linkedin.com/jobs/search
+    search_params:
+      - "frontend developer junior"
+      - "react developer junior"
+      - "desenvolvedor frontend junior"
+    location: Brasil
+    max_jobs: 10
+    delay_min: 4
+    delay_max: 8
