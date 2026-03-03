@@ -7,12 +7,12 @@ from ..storage.models import Application, Job
 FOOTER_PT = (
     "\n\nAtenciosamente,\nDaniel Antunes\n\n"
     "P.S. Esta candidatura foi enviada via meu agente autônomo de aplicações — "
-    "um projeto pessoal em Python. Código disponível em github.com/danielantunes-repo."
+    "um projeto pessoal em Python. Código disponível em github.com/danielantunes-repo/job-agent."
 )
 FOOTER_EN = (
     "\n\nBest regards,\nDaniel Antunes\n\n"
     "P.S. This application was sent via my personal autonomous job application agent — "
-    "a Python project. Code available at github.com/danielantunes-repo."
+    "a Python project. Code available at github.com/danielantunes-repo/job-agent."
 )
 
 PORTUGUESE_MARKERS = [
